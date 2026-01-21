@@ -1,0 +1,24 @@
+.con{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 20vmin;
+    width: 20vmin;
+    font-size: 8vmin;
+    color: red;
+}
+body{
+    text-align: center;
+    background-color: aqua;
+}
