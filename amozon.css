@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+.nav{
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    background-image: url("https://www.dafontfree.co/wp-content/uploads/2021/11/Amazon-Logo-Font-1-scaled.jpg");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.nav-sign2:hover{
+    border: 1px solid white;
+}
+.nav-sign:hover{
+    border: 1px solid white;
+}
+.nav-logo:hover{
+    border: 1px solid white;
+}
+.nav-last:hover{
+    border: 1px solid white;
+}
+.nav-l{
+    display: flex;
+}
+.d1{
+    color: #cccccc;
+    font-size: 0.7rem;
+    margin-left: 15px;
+}
+.d2{
+    font-size: 1rem;
+}
+.nav-add:hover{
+    border: 1px solid white;
+}
+.nav-se{
+    display: flex;
+    margin-left: 5px;
+    width: 620px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: pink;
+}
+.se-ico{
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    color: black;
+}
+.nav-se:hover{
+    border: 3px solid orange;
+}
+.d3{
+    width: 50px;
+    text-align: center;
+    border-radius: 5px;
+}
+.d4{
+    width: 100%;
+}
+.nav-last{
+    display: flex;
+    height: 50px;
+    width: 50px;
+    align-items: center;
+}
+.n2{
+    background-color: #222f3d;
+    display: flex;
+    height: 40px;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.n2-all{
+    display: flex;
+}
+.n2-opt{
+    width: 70%;
+    font-size: 0.85rem;
+}
+.n2-opt p{
+    display: inline;
+    margin-left: 10px;
+}
+.n2-dea{
+    display: flex;
+    font-weight: 700;
+}
+.hero{
+    background-image: url("hero_image.jpg");
+    height: 300px;
+    background-size: cover;
+}
+.hero-msg{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    position: relative;
+    top: 250px;
+    width: 90%;
+    left: 40px;
+    height: 30px;
+}
+.nav-a{
+    color: blue;
+}
+.box{
+    height: 400px;
+    width: 350px;
+    background-color: white;
+}
+.shop-sec{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
+.box1-im{
+    background-image: url("box2_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box1-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.box2-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.box3-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.box4-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.box2-im{
+    background-image: url("box1_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box3-im{
+    background-image: url("box3_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box4-im{
+    background-image: url("box4_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box5-im{
+    background-image: url("box5_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box6-im{
+    background-image: url("box6_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box7-im{
+    background-image: url("box7_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box8-im{
+    background-image: url("box8_image.jpg");
+    height: 320px;
+    background-size: cover;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.box5-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.box6-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.box7-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.box8-in{
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+.fo-ba{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+.footer{
+    margin-top: 15px;
+}
+.fo-pa{
+    background-color: #222f3d;
+    height: 300px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 15px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+.fo-la{
+    background-color: #222f3d;
+    border-top: 0.5px solid white;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fo-lo{
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.J6l4vVH-BQ0tUxXXd5M3-wHaEk?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.fo-last{
+    background-color: #0f1111;
+    color: white;
+    text-align: center;
+    height: 80px;
+}
+.p1{
+    padding-top: 20px;
+}
+.p2{
+    padding-top: 10px;
+}
